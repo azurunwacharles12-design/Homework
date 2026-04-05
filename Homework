@@ -1,0 +1,13 @@
+# Storing birthday dates in 5 different variables
+friend1_birthday = "January 15th"
+friend2_birthday = "March 22nd"
+friend3_birthday = "June 10th"
+friend4_birthday = "September 5th"
+friend5_birthday = "December 25th"
+
+# Printing the birthdays
+print("Friend 1's birthday is:", friend1_birthday)
+print("Friend 2's birthday is:", friend2_birthday)
+print("Friend 3's birthday is:", friend3_birthday)
+print("Friend 4's birthday is:", friend4_birthday)
+print("Friend 5's birthday is:", friend5_birthday)
